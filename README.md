@@ -18,7 +18,15 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 1. Add [Amplitude](https://amplitude.com) as a destination in the [RudderStack dashboard](https://app.rudderstack.com/) and define all the fields.
 
 
-3. Rudder-Amplitude is available through [CocoaPods](https://cocoapods.org). To install it, simply add the following line to your Podfile:
+2. Rudder-Amplitude is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-amplitude-ios` and add the `Rudder-Amplitude` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-amplitude-ios", from: "1.3.1")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Amplitude is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
 pod 'Rudder-Amplitude'
