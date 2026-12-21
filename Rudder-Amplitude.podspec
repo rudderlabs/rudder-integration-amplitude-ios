@@ -1,6 +1,4 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 1.3.1). New releases ship via Swift Package Manager only.
 
 amplitude_sdk_version = ['>= 8.19.2', '< 9.0'] # Same range as Package.swift. Server zones are passed as raw ints (US=0, EU=1), unchanged across 8.x.
 rudder_sdk_version = '~> 1.12'
@@ -9,7 +7,7 @@ amplitude_app_events = 'Amplitude'
 
 Pod::Spec.new do |s|
   s.name             = 'Rudder-Amplitude'
-  s.version          = package['version']
+  s.version          = '1.3.1'
   s.summary          = 'Privacy and Security focused Segment-alternative. Firebase Native SDK integration support.'
 
   s.description      = <<-DESC
